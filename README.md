@@ -5,6 +5,7 @@
 > in a single conversation with Claude (Fable 5) as a "what can a small AI-assisted
 > session produce in fusion research" test. It reimplements an existing published
 > method; see [Attribution](#attribution) below for the real research it's built on.
+> More context on why: [LinkedIn post](https://www.linkedin.com/posts/nicolas-dolenc_miksi-kirjoitan-t%C3%A4m%C3%A4n-suomeksi-joku-taas-ugcPost-7479625347261612032-xgDN/)
 
 A small, self-contained, **educational** reimplementation of the first-order
 near-axis quasisymmetry (QS) construction for stellarators, plus a little
