@@ -1,5 +1,11 @@
 # Near-axis quasisymmetry: a minimal solver and an iota–elongation frontier
 
+> **🧪 This is a vibe-coded experiment, not a research contribution.**
+> The whole repo — solver, validation, optimization study, README — was built
+> in a single conversation with Claude (Fable 5) as a "what can a small AI-assisted
+> session produce in fusion research" test. It reimplements an existing published
+> method; see [Attribution](#attribution) below for the real research it's built on.
+
 A small, self-contained, **educational** reimplementation of the first-order
 near-axis quasisymmetry (QS) construction for stellarators, plus a little
 optimization study built on top of it.
